@@ -21,6 +21,10 @@
     "apps/*",
     "packages/*"
   ],
+  "resolutions": {
+    "react": "19.1.0",
+    "react-dom": "19.1.0"
+  },
   "catalog": {
       "hono": "^4.8.2",
       "@orpc/server": "^1.10.0",
